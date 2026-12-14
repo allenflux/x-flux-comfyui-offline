@@ -1,4 +1,4 @@
-# x-flux-comfyui · 接线图册
+# X-Flux · 接线图册
 
 [返回节点索引](../Readme.md#catalog)
 
@@ -19,17 +19,7 @@
 
 工作流标识 `ApplyAdvancedFluxControlNet`　·　菜单 `XLabsNodes`
 
-```mermaid
-flowchart LR
-    N["Apply Advanced Flux ControlNet"]
-    A["controlnet · FluxControlNet<br/>image · IMAGE<br/>strength · FLOAT<br/>start · FLOAT<br/>另有 1 项"] -->|必填| N
-    B["controlnet_condition · ControlNetCondition"] -->|可选| N
-    N -->|输出| Z["controlnet_condition · ControlNetCondition"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Apply Advanced Flux ControlNet · 接线图](art/node-001.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -47,15 +37,7 @@ flowchart LR
 
 工作流标识 `ApplyAdvancedFluxIPAdapter`　·　菜单 `XLabsNodes`
 
-```mermaid
-flowchart LR
-    N["Apply Advanced Flux IPAdapter"]
-    A["model · MODEL<br/>ip_adapter_flux · IP_ADAPTER_FLUX<br/>image · IMAGE<br/>begin_strength · FLOAT<br/>另有 2 项"] -->|必填| N
-    N -->|输出| Z["MODEL"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Apply Advanced Flux IPAdapter · 接线图](art/node-002.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -73,17 +55,7 @@ flowchart LR
 
 工作流标识 `ApplyFluxControlNet`　·　菜单 `XLabsNodes`
 
-```mermaid
-flowchart LR
-    N["Apply Flux ControlNet"]
-    A["controlnet · FluxControlNet<br/>image · IMAGE<br/>strength · FLOAT"] -->|必填| N
-    B["controlnet_condition · ControlNetCondition"] -->|可选| N
-    N -->|输出| Z["controlnet_condition · ControlNetCondition"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Apply Flux ControlNet · 接线图](art/node-003.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -99,15 +71,7 @@ flowchart LR
 
 工作流标识 `ApplyFluxIPAdapter`　·　菜单 `XLabsNodes`
 
-```mermaid
-flowchart LR
-    N["Apply Flux IPAdapter"]
-    A["model · MODEL<br/>ip_adapter_flux · IP_ADAPTER_FLUX<br/>image · IMAGE<br/>ip_scale · FLOAT"] -->|必填| N
-    N -->|输出| Z["MODEL"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Apply Flux IPAdapter · 接线图](art/node-004.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -123,15 +87,7 @@ flowchart LR
 
 工作流标识 `LoadFluxControlNet`　·　菜单 `XLabsNodes`
 
-```mermaid
-flowchart LR
-    N["Load Flux ControlNet"]
-    A["model_name · COMBO<br/>controlnet_path · COMBO"] -->|必填| N
-    N -->|输出| Z["ControlNet · FluxControlNet"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Load Flux ControlNet · 接线图](art/node-005.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -145,15 +101,7 @@ flowchart LR
 
 工作流标识 `LoadFluxIPAdapter`　·　菜单 `XLabsNodes`
 
-```mermaid
-flowchart LR
-    N["Load Flux IPAdatpter"]
-    A["ipadatper · COMBO<br/>clip_vision · COMBO<br/>provider · COMBO"] -->|必填| N
-    N -->|输出| Z["ipadapterFlux · IP_ADAPTER_FLUX"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Load Flux IPAdatpter · 接线图](art/node-006.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -168,15 +116,7 @@ flowchart LR
 
 工作流标识 `FluxLoraLoader`　·　菜单 `XLabsNodes`
 
-```mermaid
-flowchart LR
-    N["Load Flux LoRA"]
-    A["model · MODEL<br/>lora_name · COMBO<br/>strength_model · FLOAT"] -->|必填| N
-    N -->|输出| Z["MODEL"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Load Flux LoRA · 接线图](art/node-007.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -191,17 +131,7 @@ flowchart LR
 
 工作流标识 `XlabsSampler`　·　菜单 `XLabsNodes`
 
-```mermaid
-flowchart LR
-    N["Xlabs Sampler"]
-    A["model · MODEL<br/>conditioning · CONDITIONING<br/>neg_conditioning · CONDITIONING<br/>noise_seed · INT<br/>另有 5 项"] -->|必填| N
-    B["latent_image · LATENT<br/>controlnet_condition · ControlNetCondition"] -->|可选| N
-    N -->|输出| Z["latent · LATENT"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![Xlabs Sampler · 接线图](art/node-008.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
